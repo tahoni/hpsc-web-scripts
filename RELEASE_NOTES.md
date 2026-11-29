@@ -10,7 +10,7 @@
   - `match_competitor.sql`: competitors per match.
   - `shooter_log.sql`: shooter log entries.
   - `shooter_log_overall.sql`: overall shooter log summary.
-  - `shooter_results.sql`: shooter results.
+  - `competitor_result.sql`: shooter results.
 
 ### Changed
 - Renamed `LICENSE` to `LICENSE.md`. The content is unchanged.
